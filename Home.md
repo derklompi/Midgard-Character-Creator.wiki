@@ -2,7 +2,7 @@
 
 ## How to use
 * Choose your race
-* Choose
+* Two Options to create a character
 
     * Manual rolling the dices
         * First the basic Values then press "check"
