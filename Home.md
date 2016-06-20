@@ -5,9 +5,7 @@
 * Two Options to create a character
 
     * Manual rolling the dices
-        * First the basic Values then press "check"
-        * The insert rest and calculate with the buttons
-
+        * Insert all values, first left side, then right side. Calculations are done automaticly
  --- OR ---
 
     * Random 
